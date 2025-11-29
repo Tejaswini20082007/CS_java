@@ -1,0 +1,14 @@
+# Ignore compiled Java classes
+*.class
+
+# Ignore SQLite database file
+*.db
+
+# Ignore JAR files
+*.jar
+
+# Ignore temp text files
+*.txt
+
+# Ignore logs
+*.log
